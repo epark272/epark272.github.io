@@ -41,7 +41,7 @@ export function Header() {
           <div className="navbar-end flex items-center gap-2">
             <button
               type="button"
-              className="btn btn-ghost btn-square focus:outline-2 focus:outline-offset-2 focus:outline-blue-600"
+              className="btn btn-ghost btn-square focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
               onClick={toggleTheme}
               aria-label={`Switch to ${theme === "modern" ? "light" : "dark"} mode`}
             >
