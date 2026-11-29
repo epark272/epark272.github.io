@@ -2,11 +2,11 @@
 @import "tailwindcss";
 
 @plugin "daisyui" {
-  themes: modern, light --default;
+  themes: dark, light --default;
 }
 
 @plugin "daisyui/theme" {
-  name: "modern";
+  name: "dark";
   color-scheme: dark;
   --color-primary: #7FA4C6;
   --color-primary-content: #12171D;
@@ -48,7 +48,7 @@
   --color-error: #8F2F2F;
 }
 
-@custom-variant dark (&:where([data-theme=modern], [data-theme=modern] *));
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 :root {
   color-scheme: light;
@@ -69,42 +69,6 @@ a {
 
 a:hover {
   @apply text-primary;
-}
-
-.linkedin-link {
-  color: #005893;
-}
-
-.linkedin-link:hover,
-.linkedin-link:active {
-  color: #fff;
-}
-
-[data-theme="modern"] .linkedin-link {
-  color: #fff;
-}
-
-[data-theme="modern"] .linkedin-link:hover,
-[data-theme="modern"] .linkedin-link:active {
-  color: #004471;
-}
-
-.portal-link {
-  color: #000;
-}
-
-.portal-link:hover,
-.portal-link:active {
-  color: #fff;
-}
-
-[data-theme="modern"] .portal-link {
-  color: #fff;
-}
-
-[data-theme="modern"] .portal-link:hover,
-[data-theme="modern"] .portal-link:active {
-  color: #000;
 }
 
 .header-home-link,

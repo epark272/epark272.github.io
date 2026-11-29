@@ -1,0 +1,39 @@
+.linkedin-link {
+  color: #005893;
+}
+
+.linkedin-link:hover,
+.linkedin-link:active {
+  background-color: #005893;
+  color: #fff;
+}
+
+[data-theme="dark"] .linkedin-link {
+  color: #fff;
+}
+
+[data-theme="dark"] .linkedin-link:hover,
+[data-theme="dark"] .linkedin-link:active {
+  background-color: #fff;
+  color: #004471;
+}
+
+.portal-link {
+  color: #000;
+}
+
+.portal-link:hover,
+.portal-link:active {
+  background-color: #000;
+  color: #fff;
+}
+
+[data-theme="dark"] .portal-link {
+  color: #fff;
+}
+
+[data-theme="dark"] .portal-link:hover,
+[data-theme="dark"] .portal-link:active {
+  background-color: #fff;
+  color: #000;
+}
